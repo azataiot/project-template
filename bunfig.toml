@@ -1,0 +1,5 @@
+# Isolated installs make the workspace boundary structural:
+# a package can only import a dependency it declares.
+
+[install]
+linker = "isolated"
